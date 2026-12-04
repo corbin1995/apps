@@ -338,6 +338,7 @@ def main():
     ap.add_argument("--url-mode", choices=["proxy", "openlist"], default=None,
                     help="proxy=Netlify Function 永久地址（默认）；openlist=OpenList 直签（临时）")
     ap.add_argument("--dry-run", action="store_true", help="只打印预览，不写文件")
+    ap.add_argument("--remote-only", action="store_true", help="只写 apps_remote.json")
     args = ap.parse_args()
 
     cfg = load_config()
@@ -380,7 +381,8 @@ def main():
         log("INFO", "dry-run，不写文件")
         return
 
-    write_json(records, JSON_PATH)
+    if not args.remote_only:
+        write_json(records, JSON_PATH)
     write_json(records, REMOTE_JSON_PATH)
     if mode == "proxy":
         log("OK  ", f"完成。链接走 Netlify Function: {cfg.get('netlify_base')}/dl/<path>")

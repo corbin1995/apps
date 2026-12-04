@@ -1365,6 +1365,26 @@
             } catch (e) {
                 state.apps = defaultApps;
             }
+            try {
+                const res = await fetch('./apps_remote.json', { cache: 'no-store' });
+                if (res.ok) {
+                    const refreshed = await res.json();
+                    state.apps = state.apps.map(app => {
+                        if (!app.version || app.version === '-') return app;
+                        const original = new URL(app.url, location.href);
+                        if (!original.search || original.origin === location.origin ||
+                            original.hostname === 'apps.sosun.cc') return app;
+                        const matches = refreshed.filter(item =>
+                            item.name === app.name && item.version === app.version);
+                        if (matches.length !== 1) return app;
+                        const candidate = new URL(matches[0].url, location.href);
+                        return candidate.protocol === 'https:' && candidate.origin === original.origin &&
+                            candidate.pathname === original.pathname ? { ...app, url: candidate.href } : app;
+                    });
+                }
+            } catch (e) {
+                // Keep the catalog URLs if refresh data is unavailable.
+            }
             // Apply tags + 启发式打 vehicle 字段
             // 注意: 缺失 vehicle 字段的app保持 undefined, 表示"两个tab都显示"
             //       不要用 detectVehicle 自动填充(会导致很多app被误归到OSN)
