@@ -1,5 +1,16 @@
 [
   {
+    "id": "app_2d9bd9",
+    "name": "【强烈推荐】智控大师",
+    "version": "v2.1.1",
+    "size": "12.27 MB",
+    "category": "工具",
+    "description": "同步自 OpenList: /CarMax/实用工具/【强烈推荐】小八智控大师/【强烈推荐】智控大师-2.1.1-1204更新.apk",
+    "icon": "./icons/app_2d9bd9.png",
+    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/%E3%80%90%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E3%80%91%E5%B0%8F%E5%85%AB%E6%99%BA%E6%8E%A7%E5%A4%A7%E5%B8%88/%E3%80%90%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E3%80%91%E6%99%BA%E6%8E%A7%E5%A4%A7%E5%B8%88-2.1.1-1204%E6%9B%B4%E6%96%B0.apk?sign=b5LlS8yvfhRMjgjEvUGVemfMI2VzWrfFt81bnH9rIZY%3D%3A0",
+    "tags": []
+  },
+  {
     "id": "app_e106c6",
     "name": "智控仪表列表",
     "version": "v1.0.8",
@@ -30,17 +41,6 @@
     "description": "同步自 OpenList: /CarMax/实用工具/【强烈推荐】小八智控大师/银河安卓11适配插件-1.0.0【银河专用】.apk",
     "icon": "./icons/11.png",
     "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/%E3%80%90%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E3%80%91%E5%B0%8F%E5%85%AB%E6%99%BA%E6%8E%A7%E5%A4%A7%E5%B8%88/%E9%93%B6%E6%B2%B3%E5%AE%89%E5%8D%9311%E9%80%82%E9%85%8D%E6%8F%92%E4%BB%B6-1.0.0%E3%80%90%E9%93%B6%E6%B2%B3%E4%B8%93%E7%94%A8%E3%80%91.apk?sign=vQ9vqRq56pkWu8RXONPsw9gEoKHNTUzjeatQiQSyskc%3D%3A0",
-    "tags": []
-  },
-  {
-    "id": "app_2d9bd9",
-    "name": "【强烈推荐】智控大师",
-    "version": "v2.1.0",
-    "size": "12.24 MB",
-    "category": "工具",
-    "description": "同步自 OpenList: /CarMax/实用工具/【强烈推荐】小八智控大师/【强烈推荐】智控大师-2.1.0-1204更新.apk",
-    "icon": "./icons/app_2d9bd9.png",
-    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/%E3%80%90%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E3%80%91%E5%B0%8F%E5%85%AB%E6%99%BA%E6%8E%A7%E5%A4%A7%E5%B8%88/%E3%80%90%E5%BC%BA%E7%83%88%E6%8E%A8%E8%8D%90%E3%80%91%E6%99%BA%E6%8E%A7%E5%A4%A7%E5%B8%88-2.1.0-1204%E6%9B%B4%E6%96%B0.apk?sign=SNmw9sypb-2GLjBhqyn0OaaOq6U3_iglm-Yl3uMAVn8%3D%3A0",
     "tags": []
   },
   {
@@ -121,14 +121,25 @@
     "tags": []
   },
   {
-    "id": "hudosn",
-    "name": "【推荐】（HUD车道级+仪表盘主题）领克OSN车机助手",
-    "version": "v3.1.0",
+    "id": "navitool",
+    "name": "NaviTool",
+    "version": "v3.1.2",
     "size": "7.73 MB",
     "category": "工具",
-    "description": "同步自 OpenList: /CarMax/实用工具/【推荐】（HUD车道级+仪表盘主题）领克OSN车机助手v3.1.0-By.Cheter.Chao.apk",
+    "description": "同步自 OpenList: /CarMax/实用工具/NaviTool-3.1.2-release-private-dpt-signed.apk",
+    "icon": "./icons/navitool.png",
+    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/NaviTool-3.1.2-release-private-dpt-signed.apk?sign=LxcYNyJs8vmfBhm4kjnquQj9YVTinHEhRWdNlWcUkAg%3D%3A0",
+    "tags": []
+  },
+  {
+    "id": "hudosn",
+    "name": "【推荐】（HUD车道级+仪表盘主题）领克OSN车机助手",
+    "version": "v3.1.1",
+    "size": "7.73 MB",
+    "category": "工具",
+    "description": "同步自 OpenList: /CarMax/实用工具/【推荐】（HUD车道级+仪表盘主题）领克OSN车机助手v3.1.1-By.Cheter.Chao.apk",
     "icon": "./icons/hudosn.png",
-    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/%E3%80%90%E6%8E%A8%E8%8D%90%E3%80%91%EF%BC%88HUD%E8%BD%A6%E9%81%93%E7%BA%A7%2B%E4%BB%AA%E8%A1%A8%E7%9B%98%E4%B8%BB%E9%A2%98%EF%BC%89%E9%A2%86%E5%85%8BOSN%E8%BD%A6%E6%9C%BA%E5%8A%A9%E6%89%8Bv3.1.0-By.Cheter.Chao.apk?sign=vw2YAlvqt90Q0zYL9sqWTukT-D31yqUi3x-WKDh9RsY%3D%3A0",
+    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/%E3%80%90%E6%8E%A8%E8%8D%90%E3%80%91%EF%BC%88HUD%E8%BD%A6%E9%81%93%E7%BA%A7%2B%E4%BB%AA%E8%A1%A8%E7%9B%98%E4%B8%BB%E9%A2%98%EF%BC%89%E9%A2%86%E5%85%8BOSN%E8%BD%A6%E6%9C%BA%E5%8A%A9%E6%89%8Bv3.1.1-By.Cheter.Chao.apk?sign=DsUQv57hxLMBVa35bnKTd2oXjIv4slMicHB26G8Zoac%3D%3A0",
     "tags": []
   },
   {
