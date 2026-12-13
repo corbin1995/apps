@@ -22,6 +22,17 @@
     "tags": []
   },
   {
+    "id": "app_bd4ec5",
+    "name": "网易云音乐车机",
+    "version": "v3.7.04",
+    "size": "34.44 MB",
+    "category": "音乐",
+    "description": "同步自 OpenList: /CarMax/媒体影音/网易云音乐车机3.7.04-旧版本.apk",
+    "icon": "./icons/app_bd4ec5.png",
+    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AA%92%E4%BD%93%E5%BD%B1%E9%9F%B3/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90%E8%BD%A6%E6%9C%BA3.7.04-%E6%97%A7%E7%89%88%E6%9C%AC.apk?sign=0K1AxQ9DXLIwMpyVEcQCEZx5oGkI47I_K3Rmt8kquog%3D%3A0",
+    "tags": []
+  },
+  {
     "id": "app_7a8725",
     "name": "[原版]汽水音乐车机版",
     "version": "v1.2.28",
@@ -30,17 +41,6 @@
     "description": "同步自 OpenList: /CarMax/媒体影音/[原版]汽水音乐车机版-1.2.28_新增功能听抖音 @骚哥推荐.apk",
     "icon": "./icons/app_7a8725.png",
     "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AA%92%E4%BD%93%E5%BD%B1%E9%9F%B3/%5B%E5%8E%9F%E7%89%88%5D%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90%E8%BD%A6%E6%9C%BA%E7%89%88-1.2.28_%E6%96%B0%E5%A2%9E%E5%8A%9F%E8%83%BD%E5%90%AC%E6%8A%96%E9%9F%B3%20%40%E9%AA%9A%E5%93%A5%E6%8E%A8%E8%8D%90.apk?sign=bro0JJ6uROwnTyhmeCoNPcrvyqJxkinzbdQPYPeq5wo%3D%3A0",
-    "tags": []
-  },
-  {
-    "id": "app_92ec51",
-    "name": "[抬高版]汽水音乐车机版",
-    "version": "v1.2.28",
-    "size": "25.17 MB",
-    "category": "音乐",
-    "description": "同步自 OpenList: /CarMax/媒体影音/[抬高版]汽水音乐车机版-1.2.28_新增功能听抖音-不挡dock@骚哥推荐.apk",
-    "icon": "./icons/app_92ec51.png",
-    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AA%92%E4%BD%93%E5%BD%B1%E9%9F%B3/%5B%E6%8A%AC%E9%AB%98%E7%89%88%5D%E6%B1%BD%E6%B0%B4%E9%9F%B3%E4%B9%90%E8%BD%A6%E6%9C%BA%E7%89%88-1.2.28_%E6%96%B0%E5%A2%9E%E5%8A%9F%E8%83%BD%E5%90%AC%E6%8A%96%E9%9F%B3-%E4%B8%8D%E6%8C%A1dock%40%E9%AA%9A%E5%93%A5%E6%8E%A8%E8%8D%90.apk?sign=GuN59hplar3VN1pr9hTkSyJRZf42L2FuDAf51kPw0-8%3D%3A0",
     "tags": []
   },
   {
@@ -519,6 +519,17 @@
     "tags": []
   },
   {
+    "id": "hudosn",
+    "name": "【推荐】（HUD车道级+仪表盘主题）领克OSN车机助手",
+    "version": "v3.1.2",
+    "size": "7.73 MB",
+    "category": "工具",
+    "description": "同步自 OpenList: /CarMax/实用工具/【推荐】（HUD车道级+仪表盘主题）领克OSN车机助手v3.1.2-By.Cheter.Chao.apk",
+    "icon": "./icons/hudosn.png",
+    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/%E3%80%90%E6%8E%A8%E8%8D%90%E3%80%91%EF%BC%88HUD%E8%BD%A6%E9%81%93%E7%BA%A7%2B%E4%BB%AA%E8%A1%A8%E7%9B%98%E4%B8%BB%E9%A2%98%EF%BC%89%E9%A2%86%E5%85%8BOSN%E8%BD%A6%E6%9C%BA%E5%8A%A9%E6%89%8Bv3.1.2-By.Cheter.Chao.apk?sign=JMtLR20yyyUxy1Vd3WGT2cRfEKTslsy2GGhCterpqCk%3D%3A0",
+    "tags": []
+  },
+  {
     "id": "carmax",
     "name": "CarMax商店",
     "version": "v6.0.0",
@@ -527,28 +538,6 @@
     "description": "同步自 OpenList: /CarMax/实用工具/CarMax商店-6.0.0-6000-lynkco-Android9.apk",
     "icon": "./icons/carmax.png",
     "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/CarMax%E5%95%86%E5%BA%97-6.0.0-6000-lynkco-Android9.apk?sign=q2H4ksleXu4szKM2ncRVHpho_O6dU84-h0ZcetayIuo%3D%3A0",
-    "tags": []
-  },
-  {
-    "id": "navitool",
-    "name": "NaviTool",
-    "version": "v3.1.2",
-    "size": "7.73 MB",
-    "category": "工具",
-    "description": "同步自 OpenList: /CarMax/实用工具/NaviTool-3.1.2-release-private-dpt-signed.apk",
-    "icon": "./icons/navitool.png",
-    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/NaviTool-3.1.2-release-private-dpt-signed.apk?sign=LxcYNyJs8vmfBhm4kjnquQj9YVTinHEhRWdNlWcUkAg%3D%3A0",
-    "tags": []
-  },
-  {
-    "id": "hudosn",
-    "name": "【推荐】（HUD车道级+仪表盘主题）领克OSN车机助手",
-    "version": "v3.1.1",
-    "size": "7.73 MB",
-    "category": "工具",
-    "description": "同步自 OpenList: /CarMax/实用工具/【推荐】（HUD车道级+仪表盘主题）领克OSN车机助手v3.1.1-By.Cheter.Chao.apk",
-    "icon": "./icons/hudosn.png",
-    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AE%9E%E7%94%A8%E5%B7%A5%E5%85%B7/%E3%80%90%E6%8E%A8%E8%8D%90%E3%80%91%EF%BC%88HUD%E8%BD%A6%E9%81%93%E7%BA%A7%2B%E4%BB%AA%E8%A1%A8%E7%9B%98%E4%B8%BB%E9%A2%98%EF%BC%89%E9%A2%86%E5%85%8BOSN%E8%BD%A6%E6%9C%BA%E5%8A%A9%E6%89%8Bv3.1.1-By.Cheter.Chao.apk?sign=DsUQv57hxLMBVa35bnKTd2oXjIv4slMicHB26G8Zoac%3D%3A0",
     "tags": []
   },
   {
