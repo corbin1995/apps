@@ -22,6 +22,17 @@
     "tags": []
   },
   {
+    "id": "qq--wu",
+    "name": "【推荐】QQ音乐车机版-底部抬高，沉浸状态栏-wu哥制作",
+    "version": "-",
+    "size": "80.04 MB",
+    "category": "音乐",
+    "description": "同步自 OpenList: /CarMax/媒体影音/【推荐】QQ音乐车机版-底部抬高，沉浸状态栏-wu哥制作.apk",
+    "icon": "./icons/qq--wu.png",
+    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%AA%92%E4%BD%93%E5%BD%B1%E9%9F%B3/%E3%80%90%E6%8E%A8%E8%8D%90%E3%80%91QQ%E9%9F%B3%E4%B9%90%E8%BD%A6%E6%9C%BA%E7%89%88-%E5%BA%95%E9%83%A8%E6%8A%AC%E9%AB%98%EF%BC%8C%E6%B2%89%E6%B5%B8%E7%8A%B6%E6%80%81%E6%A0%8F-wu%E5%93%A5%E5%88%B6%E4%BD%9C.apk?sign=zlFPIO03vd8EqgIdCgQK0owl5MG0dB3YkEc2UVCyVrU%3D%3A0",
+    "tags": []
+  },
+  {
     "id": "app_6b6ee5",
     "name": "【推荐】网易云极氪版",
     "version": "v1.9.24",
@@ -959,14 +970,25 @@
     "tags": []
   },
   {
-    "id": "app_e46176",
-    "name": "【通用】高德",
+    "id": "app_d0eb6d",
+    "name": "【共存】高德",
     "version": "v9.5",
     "size": "169.17 MB",
     "category": "导航",
-    "description": "同步自 OpenList: /CarMax/地图导航/【地图推荐】深度定制高德地图9.5-小八/【通用】高德9.5_车机TTS_巡航红绿灯0919更新_深度适配小八桌面.apk",
-    "icon": "./icons/app_e46176.png",
-    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%9C%B0%E5%9B%BE%E5%AF%BC%E8%88%AA/%E3%80%90%E5%9C%B0%E5%9B%BE%E6%8E%A8%E8%8D%90%E3%80%91%E6%B7%B1%E5%BA%A6%E5%AE%9A%E5%88%B6%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE9.5-%E5%B0%8F%E5%85%AB/%E3%80%90%E9%80%9A%E7%94%A8%E3%80%91%E9%AB%98%E5%BE%B79.5_%E8%BD%A6%E6%9C%BATTS_%E5%B7%A1%E8%88%AA%E7%BA%A2%E7%BB%BF%E7%81%AF0919%E6%9B%B4%E6%96%B0_%E6%B7%B1%E5%BA%A6%E9%80%82%E9%85%8D%E5%B0%8F%E5%85%AB%E6%A1%8C%E9%9D%A2.apk?sign=T47eS6yZfP75KIxBuKJN8TUiJ8dCzO053Mjs6tJKZgE%3D%3A0",
+    "description": "同步自 OpenList: /CarMax/地图导航/【地图推荐】深度定制高德地图9.5-小八/【共存】高德9.5_车机TTS_路口原图1223更新_深度适配小八桌面.apk",
+    "icon": "./icons/app_d0eb6d.png",
+    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%9C%B0%E5%9B%BE%E5%AF%BC%E8%88%AA/%E3%80%90%E5%9C%B0%E5%9B%BE%E6%8E%A8%E8%8D%90%E3%80%91%E6%B7%B1%E5%BA%A6%E5%AE%9A%E5%88%B6%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE9.5-%E5%B0%8F%E5%85%AB/%E3%80%90%E5%85%B1%E5%AD%98%E3%80%91%E9%AB%98%E5%BE%B79.5_%E8%BD%A6%E6%9C%BATTS_%E8%B7%AF%E5%8F%A3%E5%8E%9F%E5%9B%BE1223%E6%9B%B4%E6%96%B0_%E6%B7%B1%E5%BA%A6%E9%80%82%E9%85%8D%E5%B0%8F%E5%85%AB%E6%A1%8C%E9%9D%A2.apk?sign=RX5vTVBoQiY0cBg7U3mgiySfZKp8ccp2Lcc_PqTGQQg%3D%3A0",
+    "tags": []
+  },
+  {
+    "id": "app_9cc1b3",
+    "name": "高德",
+    "version": "v9.5",
+    "size": "169.29 MB",
+    "category": "导航",
+    "description": "同步自 OpenList: /CarMax/地图导航/【地图推荐】深度定制高德地图9.5-小八/高德9.5_车机TTS_路口原图1223更新_深度适配小八桌面.apk",
+    "icon": "./icons/app_9cc1b3.png",
+    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%9C%B0%E5%9B%BE%E5%AF%BC%E8%88%AA/%E3%80%90%E5%9C%B0%E5%9B%BE%E6%8E%A8%E8%8D%90%E3%80%91%E6%B7%B1%E5%BA%A6%E5%AE%9A%E5%88%B6%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE9.5-%E5%B0%8F%E5%85%AB/%E9%AB%98%E5%BE%B79.5_%E8%BD%A6%E6%9C%BATTS_%E8%B7%AF%E5%8F%A3%E5%8E%9F%E5%9B%BE1223%E6%9B%B4%E6%96%B0_%E6%B7%B1%E5%BA%A6%E9%80%82%E9%85%8D%E5%B0%8F%E5%85%AB%E6%A1%8C%E9%9D%A2.apk?sign=45bC1t9m3KCDXIzH-Vpi9fCpyDGTMLBuQ3QaoCyv0Iw%3D%3A0",
     "tags": []
   },
   {
@@ -978,17 +1000,6 @@
     "description": "同步自 OpenList: /CarMax/地图导航/【地图推荐】深度定制高德地图9.5-小八/11-21更新-高德地图车道级_小八桌面适配版.apk",
     "icon": "./icons/11-21.png",
     "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%9C%B0%E5%9B%BE%E5%AF%BC%E8%88%AA/%E3%80%90%E5%9C%B0%E5%9B%BE%E6%8E%A8%E8%8D%90%E3%80%91%E6%B7%B1%E5%BA%A6%E5%AE%9A%E5%88%B6%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE9.5-%E5%B0%8F%E5%85%AB/11-21%E6%9B%B4%E6%96%B0-%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE%E8%BD%A6%E9%81%93%E7%BA%A7_%E5%B0%8F%E5%85%AB%E6%A1%8C%E9%9D%A2%E9%80%82%E9%85%8D%E7%89%88.apk?sign=EYevBXEMyPJxkhvt3KTZR5YXI8QlevEJgUeusV2JDTU%3D%3A0",
-    "tags": []
-  },
-  {
-    "id": "app_d0eb6d",
-    "name": "【共存】高德",
-    "version": "v9.5",
-    "size": "169.16 MB",
-    "category": "导航",
-    "description": "同步自 OpenList: /CarMax/地图导航/【地图推荐】深度定制高德地图9.5-小八/【共存】高德9.5_车机TTS_巡航红绿灯0919更新_深度适配小八桌面.apk",
-    "icon": "./icons/app_d0eb6d.png",
-    "url": "http://appstore.cnmlynk.org/d/CarMax/%E5%9C%B0%E5%9B%BE%E5%AF%BC%E8%88%AA/%E3%80%90%E5%9C%B0%E5%9B%BE%E6%8E%A8%E8%8D%90%E3%80%91%E6%B7%B1%E5%BA%A6%E5%AE%9A%E5%88%B6%E9%AB%98%E5%BE%B7%E5%9C%B0%E5%9B%BE9.5-%E5%B0%8F%E5%85%AB/%E3%80%90%E5%85%B1%E5%AD%98%E3%80%91%E9%AB%98%E5%BE%B79.5_%E8%BD%A6%E6%9C%BATTS_%E5%B7%A1%E8%88%AA%E7%BA%A2%E7%BB%BF%E7%81%AF0919%E6%9B%B4%E6%96%B0_%E6%B7%B1%E5%BA%A6%E9%80%82%E9%85%8D%E5%B0%8F%E5%85%AB%E6%A1%8C%E9%9D%A2.apk?sign=T5Eifpke73kvmmVRDamlCf3dam-jOp8xs3IrDH46k48%3D%3A0",
     "tags": []
   },
   {
