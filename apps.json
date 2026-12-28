@@ -1,5 +1,37 @@
 [
   {
+    "id": "32122c45efba",
+    "name": "媒体控制器",
+    "version": "v2.3.0",
+    "category": "",
+    "description": "",
+    "icon": "",
+    "icon_url": "",
+    "url": "https://apps.sosun.cc/static/downloads/mei_ti_kong_zhi_qi_flymeauto.2.3.0.j1.patch2._automediacontrol_q8155_kx11_a5_260_2.apk",
+    "download_url": "https://apps.sosun.cc/api/apps/32122c45efba/download",
+    "tags": [],
+    "size": "17.7 MB",
+    "vehicle": "",
+    "featured": false,
+    "sort_order": 0
+  },
+  {
+    "id": "84f345a55b46",
+    "name": "音乐桥接（方控加氛围灯联动）",
+    "version": "v1.5",
+    "category": "",
+    "description": "",
+    "icon": "./icons/app_vid_024.png",
+    "icon_url": "https://apps.sosun.cc/icons/raw/app_vid_024.png",
+    "url": "https://apps.sosun.cc/static/downloads/mediabridge_1.5_gearaware_avas_2.apk",
+    "download_url": "https://apps.sosun.cc/api/apps/84f345a55b46/download",
+    "tags": [],
+    "size": "515.1 KB",
+    "vehicle": "26星越L等",
+    "featured": false,
+    "sort_order": 0
+  },
+  {
     "id": "9915e7858bd8",
     "name": "osn方控插件",
     "version": "0.0.1",
